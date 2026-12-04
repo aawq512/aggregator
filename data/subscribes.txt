@@ -1,1 +1,1 @@
-https://www.yywhale.com/api/v1/client/subscribe?token=1b60737d70b6b05a433b1708eff5edcc
+https://www.yywhale.com/api/v1/client/subscribe?token=b708b21708eccaec562dc2332a8a59c2
